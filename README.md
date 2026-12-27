@@ -16,7 +16,12 @@
     </td>
     <td align="center" valign="top">
       <a href="https://athan.manwar.org">
-        <img src="https://theweeklychallenge.org/images/athan.png" width="150" alt="The Athan App">
+        <img src="https://manwar.org/images/athan.png" width="150" alt="The Athan App">
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://tilawah.manwar.org">
+        <img src="https://manwar.org/images/tilawah.png" width="150" alt="The Tilawah App">
       </a>
     </td>
   </tr>
@@ -29,6 +34,9 @@
     </td>
     <td align="center" valign="top">
       <a href="https://athan.manwar.org"><strong>The Athan App</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://tilawah.manwar.org"><strong>The Tilawah App</strong></a>
     </td>
   </tr>  
 </table>
