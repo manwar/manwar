@@ -10,7 +10,7 @@
       </a>
     </td>
     <td align="center" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=org.theweeklychallenge.app">
+      <a href="https://theweeklychallenge.manwar.org">
         <img src="https://theweeklychallenge.org/images/twc.png" width="150" alt="The Weekly Challenge App">
       </a>
     </td>
@@ -30,7 +30,7 @@
       <a href="https://design-patterns-in-modern-perl.com"><strong>The Book</strong></a>
     </td>
     <td align="center" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=org.theweeklychallenge.app"><strong>The Weekly Challenge App</strong></a>
+      <a href="https://theweeklychallenge.manwar.org"><strong>The Weekly Challenge App</strong></a>
     </td>
     <td align="center" valign="top">
       <a href="https://athan.manwar.org"><strong>The Athan App</strong></a>
