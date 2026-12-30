@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="https://design-patterns-in-modern-perl.com"><strong>The Book</strong></a>
+      <a href="https://design-patterns-in-modern-perl.com"><strong>Design Patterns in Modern Perl</strong></a>
     </td>
     <td align="center" valign="top">
       <a href="https://theweeklychallenge.manwar.org"><strong>The Weekly Challenge App</strong></a>
