@@ -4,41 +4,44 @@
 
 <table>
   <tr>
-    <td align="center" valign="top">
+    <td align="center" valign="top" colspan="3">
       <a href="https://design-patterns-in-modern-perl.com">
         <img src="https://theweeklychallenge.org/images/blog/design-patterns-in-modern-perl.png" width="150" alt="Design Patterns in Modern Perl">
       </a>
+      <br>
+      <a href="https://design-patterns-in-modern-perl.com"><strong>Design Patterns in Modern Perl</strong></a>
     </td>
-    <td align="center" valign="top">
-      <a href="https://theweeklychallenge.manwar.org">
-        <img src="https://theweeklychallenge.org/images/twc.png" width="150" alt="The Weekly Challenge App">
+    <td align="center" valign="top" colspan="3">
+      <a href="https://dbic.manwar.org">
+        <img src="https://dbic.manwar.org/images/cover.png" width="150" alt="Database Programming in Modern Perl">
       </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://athan.manwar.org">
-        <img src="https://manwar.org/images/athan.png" width="150" alt="The Athan App">
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://tilawah.manwar.org">
-        <img src="https://manwar.org/images/tilawah.png" width="150" alt="The Tilawah App">
-      </a>
+      <br>
+      <a href="https://dbic.manwar.org"><strong>Database Programming in Modern Perl</strong></a>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <a href="https://design-patterns-in-modern-perl.com"><strong>Design Patterns in Modern Perl</strong></a>
-    </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" colspan="2">
+      <a href="https://theweeklychallenge.manwar.org">
+        <img src="https://theweeklychallenge.org/images/twc.png" width="150" alt="The Weekly Challenge App">
+      </a>
+      <br>
       <a href="https://theweeklychallenge.manwar.org"><strong>The Weekly Challenge App</strong></a>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" colspan="2">
+      <a href="https://athan.manwar.org">
+        <img src="https://manwar.org/images/athan.png" width="150" alt="The Athan App">
+      </a>
+      <br>
       <a href="https://athan.manwar.org"><strong>The Athan App</strong></a>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" colspan="2">
+      <a href="https://tilawah.manwar.org">
+        <img src="https://manwar.org/images/tilawah.png" width="150" alt="The Tilawah App">
+      </a>
+      <br>
       <a href="https://tilawah.manwar.org"><strong>The Tilawah App</strong></a>
     </td>
-  </tr>  
+  </tr>
 </table>
 
 - 🔭 I’m working full time as **Senior Perl Developer** @ [**Oleeo Ltd**](https://www.oleeo.com).
