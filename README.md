@@ -56,7 +56,7 @@
 
 - 🔭 I run coding [**YouTube channel**](https://www.youtube.com/c/mohammadsajidanwar).
   
-- 🔭 I run and manage, **Dancer2** powered personal website: [**https://manwar.org**](https://manwar.org)
+- 🔭 I run **Dancer2** powered personal website: [**https://manwar.org**](https://manwar.org)
 
 - 🔭 I run [**Map::Tube Explorer**](https://map.manwar.org) powered by **Map::Tube** and **PAGI::FastAPI**.
 
